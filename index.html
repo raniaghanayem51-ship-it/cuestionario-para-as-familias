@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="gl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario Diagnóstico: Familias e Inclusión</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+        :root {
+            --color-principal: #0077b6; /* Azul profundo */
+            --color-secundario: #48cae4; /* Azul brillante */
+            --color-fondo: #1a1a2e; /* Fondo escuro (epic) */
+            --color-texto: #e9ecef; /* Texto claro */
+            --color-card: #2e2e4e; /* Fondo de sección */
+            --color-sombra: rgba(0, 0, 0, 0.5);
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: var(--color-fondo);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px var(--color-sombra);
+        }
+
+        h1 {
+            color: var(--color-secundario);
+            text-align: center;
+            border-bottom: 3px solid var(--color-principal);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            text-shadow: 0 0 5px var(--color-principal);
+        }
+
+        .seccion {
+            background-color: var(--color-card);
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            border-left: 5px solid var(--color-secundario);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            color: var(--color-secundario);
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .pregunta {
+            margin-bottom: 20px;
+            border-top: 1px dashed var(--color-principal);
+            padding-top: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .opcions-likert {
+            display: flex;
+            justify-content: space-between;
+            background-color: #1a1a3e;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .opcion-radio {
+            text-align: center;
+            cursor: pointer;
+        }
+        
+        .opcion-radio input[type="radio"] {
+            margin-top: 5px;
+            accent-color: var(--color-secundario);
+        }
+        
+        textarea {
+            width: 98%;
+            padding: 10px;
+            border: 1px solid var(--color-principal);
+            border-radius: 5px;
+            background-color: #38385e;
+            color: var(--color-texto);
+            min-height: 80px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: var(--color-principal);
+            color: var(--color-texto);
+            border: none;
+            border-radius: 8px;
+            font-size: 1.2em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+            box-shadow: 0 5px 15px var(--color-principal);
+        }
+
+        .submit-btn:hover {
+            background-color: var(--color-secundario);
+            transform: translateY(-2px);
+            box-shadow: 0 7px 20px var(--color-secundario);
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Avaliación Diagnóstica: Familias e Inclusión Educativa</h1>
+    <p style="text-align: center; color: #a0aec0;">Ferramenta para coñecer as necesidades e a perspectiva das familias.</p>
+
+    <form onsubmit="alert('Datos enviados ao Servidor de Apoio Familiar. Grazas pola súa colaboración.'); return false;">
+
+        <section class="seccion">
+            <h2>BLOQUE I: Coñecemento e Apoio no Fogar</h2>
+            <p style="color: #a0aec0; font-style: italic;">Valore o seu nivel de acordo cos seguintes enunciados (1=Totalmente en Desacordo; 5=Totalmente de Acordo).</p>
+
+            <div class="pregunta">
+                <label>1. Coñezo en profundidade o significado do diagnóstico do meu/miña fillo/a (p. ex., Parálise Cerebral Infantil) e as súas implicacións na aprendizaxe e na vida diaria.</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p1_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p1_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p1_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p1_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p1_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>2. Utilizo no fogar estratexias de anticipación similares ás da escola (p. ex., axendas visuais, rutinas claras, reloxos de tempo visual).</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p2_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p2_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p2_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p2_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p2_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>3. Que profesionais externos atenden actualmente ao/á seu/súa fillo/a (p. ex., fisioterapeuta, logopeda, terapeuta ocupacional)?</label>
+                <textarea name="p3_aberta" placeholder="Escriba aquí os profesionais e as súas funcións..."></textarea>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>BLOQUE II: Necesidades de Información e Formación</h2>
+            <p style="color: #a0aec0; font-style: italic;">Indique as áreas onde desexaría máis apoio ou información.</p>
+            
+            <div class="pregunta">
+                <label>4. Gustaríame recibir formación específica sobre o uso de Tecnoloxía de Apoio (TA) na casa para mellorar a autonomía do meu/miña fillo/a.</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p4_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p4_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p4_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p4_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p4_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>5. Gustaríame recibir orientación para xestionar de forma efectiva as crises de frustración ou os problemas de conduta derivados da súa condición.</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p5_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p5_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p5_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p5_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p5_likert" value="5"></label>
+                </div>
+            </div>
+            
+            <div class="pregunta">
+                <label>6. Cal é o tema sobre o que desexaría recibir un obradoiro ou charla formativa por parte do centro?</label>
+                <textarea name="p6_aberta" placeholder="Escriba o tema que lle gustaría explorar..."></textarea>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>BLOQUE III: Comunicación e Clima Escolar</h2>
+            <p style="color: #a0aec0; font-style: italic;">Valore a comunicación e a experiencia do centro.</p>
+
+            <div class="pregunta">
+                <label>7. A información que recibo do centro sobre as adaptacións curriculares e os obxectivos de meu/miña fillo/a é clara e suficiente.</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p7_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p7_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p7_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p7_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p7_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>8. Sinto que o meu/miña fillo/a está totalmente integrado/a e valorado/a polo profesorado e os seus compañeiros/as no centro.</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p8_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p8_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p8_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p8_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p8_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>9. Como valora a frecuencia e os medios de comunicación actuais coa titora e os especialistas (PT/AL)?</label>
+                <textarea name="p9_aberta" placeholder="Escriba a súa valoración e suxestións..."></textarea>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>BLOQUE IV: Participación e Colaboración</h2>
+            <p style="color: #a0aec0; font-style: italic;">Valore a súa capacidade e vontade de colaborar co Proxecto Educativo de Centro.</p>
+
+            <div class="pregunta">
+                <label>10. Estou disposto/a a participar en obradoiros ou actividades conxuntas co alumnado para promover a inclusión e a visibilidade da diversidade.</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p10_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p10_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p10_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p10_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p10_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>11. Podería achegar materiais, experiencias ou coñecementos específicos sobre a condición do/a meu/miña fillo/a que sexan útiles para a formación do profesorado.</label>
+                <div class="opcions-likert">
+                    <label class="opcion-radio">1<input type="radio" name="p11_likert" value="1" required></label>
+                    <label class="opcion-radio">2<input type="radio" name="p11_likert" value="2"></label>
+                    <label class="opcion-radio">3<input type="radio" name="p11_likert" value="3"></label>
+                    <label class="opcion-radio">4<input type="radio" name="p11_likert" value="4"></label>
+                    <label class="opcion-radio">5<input type="radio" name="p11_likert" value="5"></label>
+                </div>
+            </div>
+
+            <div class="pregunta">
+                <label>12. Menciónenos calquera outra necesidade, dúbida ou suxestión que teña sobre a atención educativa do/a seu/súa fillo/a neste momento.</label>
+                <textarea name="p12_aberta" placeholder="Escriba aquí os seus comentarios finais..."></textarea>
+            </div>
+        </section>
+
+        <button type="submit" class="submit-btn">ENVIAR DATOS DA AVALIACIÓN FAMILIAR</button>
+    </form>
+</div>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
